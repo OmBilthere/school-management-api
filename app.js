@@ -9,6 +9,7 @@ const app = express();
 
 app.use(cors());
 app.use(express.json());
+
 app.use("/api/schools", schoolRoutes);
 
 app.get("/", (req, res) => {
